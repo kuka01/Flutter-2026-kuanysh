@@ -1,21 +1,31 @@
-<!-- One page. Fill the brackets, then export to PDF as docs/cv.pdf
-     (VS Code "Markdown PDF" extension, or paste into Word/Google Docs → Save as PDF). -->
-
 # Kuanysh Tashbolat
-Almaty, Kazakhstan · [email] · github.com/kuka01 · [linkedin.com/in/…]
+**Junior Flutter Developer**
+Almaty, Kazakhstan · kuanyshtashbolat@gmail.com · [github.com/kuka01](https://github.com/kuka01) · [linkedin.com/in/kuanysh-tashbolat-b2ab44455](https://www.linkedin.com/in/kuanysh-tashbolat-b2ab44455/)
 
-## Education
-**Kazakh-British Technical University (KBTU)**, Almaty — B.Sc. [specialty], [2022–2026]
+PDF version: [cv.pdf](cv.pdf)
+
+## Summary
+Student developer who builds Flutter apps end to end: REST data, state management, offline storage, tests and a signed Android release. Looking for a junior / intern Flutter position.
 
 ## Projects
-**Users — Flutter.** Multi-screen client for a REST API with provider state management, offline file cache, secure token storage, sealed error handling with Retry, [N] unit/widget tests (MockClient, fakes), and a signed, obfuscated release APK with three build environments. github.com/kuka01/Flutter-2026-kuanysh/tree/main/practice_14 — Release v1.0.1, try it on your phone.
+**Users — Flutter REST client** (individual, 2026)
+Multi-screen app on top of a REST API: sign-in with the token in secure storage, list → details → create, profile photo from the camera. State with provider/ChangeNotifier; repository behind an interface with HTTP and fake implementations; offline file cache with a "saved data" banner; sealed error types with Retry. Signed, obfuscated release APK with three build environments (local / staging / prod) and an About screen.
+[practice_14](../../practice_14)
 
-**[Lab 2 / second project] — Flutter.** [One paragraph, four lines max: what it is, 3–4 nouns that are files in the repo, team size and your part.] github.com/kuka01/[…]
+**Shop — cart with shared state** (course practice) — book catalogue and cart screens sharing one ChangeNotifier; cart badge rebuilds on change. [practice_9](../../practice_9)
+
+**Reading list** (course practice) — library, detail and add-book screens with a Book model, navigation with results, extracted list-tile widgets. [practice_8](../../practice_8)
+
+**Sign-up form** (course practice) — form with controllers and validators for every field and a summary card. [practice_7](../../practice_7)
 
 ## Skills
-**Keep (each has a file behind it):** Flutter, Dart, provider / ChangeNotifier, REST with http and JSON models, shared_preferences and flutter_secure_storage, unit and widget tests, git & GitHub, signed Android release (Gradle signing, --dart-define environments)
+**Use in projects:** Flutter, Dart, provider / ChangeNotifier, Navigator, Forms & validation, REST with http and JSON models, shared_preferences, flutter_secure_storage, path_provider, image_picker & permissions, unit and widget tests (MockClient, fakes), Android release (Gradle signing, versioning, --dart-define), Git & GitHub
 
-**Learning:** [e.g. Riverpod, Firebase, CI with GitHub Actions — only things you followed one tutorial in]
+**Learning:** Riverpod, Firebase, CI with GitHub Actions
+
+## Education
+**Kazakh-British Technical University (KBTU)**, Almaty — Bachelor's degree (in progress)
+Relevant courses: Mobile Development (Flutter), Operating Systems (openEuler / Linux)
 
 ## Languages
-Kazakh — native · Russian — fluent · English — [level]
+Kazakh — native · Russian — fluent · English — B1 (Intermediate)
